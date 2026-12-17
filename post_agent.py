@@ -130,7 +130,7 @@ def build_post(row, upcoming):
     if row.get("summary"):
         lines += ["", shorten(row["summary"], MAX_SUMMARY)]
     if row.get("who"):
-        who = shorten(row["who"], 120)
+        who = shorten(row["who"], 300)
         lines += ["", f"👤 المسئول: {who}"]
     if row.get("join") and upcoming:
         j = shorten(row["join"], 150)
